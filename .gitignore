@@ -3,3 +3,6 @@ __pycache__/
 data/rakuten_boots.json
 data/rakuten_backpacks.json
 data/rakuten_rainwear.json
+
+# 内部資料。正本は非公開の affiliate-ops/sites/yama-hajime/。公開リポジトリに入れない
+/VERIFIED_FACTS.md
