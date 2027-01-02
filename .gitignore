@@ -6,3 +6,6 @@ data/rakuten_rainwear.json
 
 # 内部資料。正本は非公開の affiliate-ops/sites/yama-hajime/。公開リポジトリに入れない
 /VERIFIED_FACTS.md
+
+# 公開前の点検(.githooks/check_public.py)で使う、非公開の言葉の一覧
+*private-words*
